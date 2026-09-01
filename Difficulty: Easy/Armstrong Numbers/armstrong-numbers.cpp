@@ -2,7 +2,6 @@
 class Solution {
   public:
     bool armstrongNumber(int n) {
-        int original = n;
         int temp = n;
         int count = 0;
         
@@ -23,6 +22,6 @@ class Solution {
         }
         
         //step3 : compare
-        return sum == original;
+        return sum == n;
     }
 };
