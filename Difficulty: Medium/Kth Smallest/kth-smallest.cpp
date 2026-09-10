@@ -1,9 +1,8 @@
 class Solution {
   public:
     int kthSmallest(vector<int> &arr, int k) {
-        //priority queue
-        // priority_queue<int, vector<int>, greater<int>> pq;   //min heap
-        priority_queue<int> pq;       //max heap
+        // code here
+        priority_queue<int, vector<int>> pq;
         
         for(int num : arr){
             pq.push(num);
@@ -12,6 +11,7 @@ class Solution {
                 pq.pop();
             }
         }
+        
         return pq.top();
     }
 };
