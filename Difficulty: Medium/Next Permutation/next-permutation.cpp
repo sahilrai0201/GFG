@@ -3,23 +3,25 @@ class Solution {
     void nextPermutation(vector<int>& arr) {
         // code here
         int n = arr.size();
-        int i = n-2;
+        int i = n - 2;
         
+        //Find the first decreasing element from right
         while(i >= 0 && arr[i] >= arr[i+1]){
             i--;
         }
         
+        //find next greater element
         if(i >= 0){
             int j = n-1;
+            
             while(arr[j] <= arr[i]){
                 j--;
             }
+            
             swap(arr[i], arr[j]);
         }
         
+        //reverse from next index of i
         reverse(arr.begin() + i + 1, arr.end());
     }
 };
-
-
-//TC = O(N) & SC = O(1)------------------>
